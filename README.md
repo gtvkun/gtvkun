@@ -5,7 +5,7 @@ Sou o **Gustavo Domingos** — engenheiro, educador e curioso por tecnologia des
 Tenho uma longa estrada na área técnica (elétrica, eletrônica, redes, automação...) e também já atuei como instrutor em cursos técnicos. Mas nos últimos tempos, estou ampliando minha carreira com foco em:
 
 🚀 **Ciência de Dados**  
-🧬 **Algoritmos Genéticos**  
+🧠  **Machine Learning**  
 💻 **Linguagens de Programação** (Python, HTML, entre outras)
 
 Gosto de aprender coisas novas, resolver problemas com código e transformar ideias em projetos que funcionam na prática.  
@@ -15,7 +15,9 @@ Gosto de aprender coisas novas, resolver problemas com código e transformar ide
 ### 🔧 Alguns projetos que desenvolvi:
 
 - [**AGMaquinas**](https://github.com/gtvkun/AGMaquinas): sistema para manutenção de máquinas industriais (Python)  
-- [**amigoSecreto**](https://github.com/gtvkun/amigoSecreto): sorteador simples feito em HTML  
+- [**amigoSecreto**](https://github.com/gtvkun/amigoSecreto): sorteador simples feito em HTML 
+- [**Simulador5G**](https://github.com/gtvkun/Simulador-5G): aplicação web interativa para simular o desempenho e a cobertura de uma small cell 5G
+ 
 
 ---
 
