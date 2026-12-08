@@ -31,7 +31,7 @@ Gosto de aprender coisas novas, resolver problemas com código e transformar ide
 ### 📬 Bora trocar uma ideia?
 
 📧 gustavo.domingos@hotmail.com  
-🔗 [LinkedIn](https://www.linkedin.com/in/gustavocoelhodomingos/)
+🔗 [LinkedIn](www.linkedin.com/in/gustavo-coelho-domingos)
 
 ---
 
